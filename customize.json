@@ -1,0 +1,30 @@
+{
+  "greeting": "Hey",
+  "name": "Arpitaa ji",
+  "greetingText": "My dear friend & absolute favorite person! 💖✨",
+  "wishText": "May your life be full of endless laughter, pure joy, success, and all the happiness in the universe. So lucky to have a friend like you! 💖🎂",
+  "imagePath": "",
+  "text1": "It's your birthday, Arpitaa ji!!! 🥳💖",
+  "textInChatBox": "Happy Birthday to the most beautiful, sweet, and caring friend in the world, Arpitaa ji! Thank you for bringing so much love, warmth, and happiness into my life. You mean everything to me! 🎉💖✨",
+  "sendButtonLabel": "Send with Love 💌",
+  "text2": "I wanted to give you a special surprise, Arpitaa ji",
+  "text3": "So I thought about it for a long time...",
+  "text4": "I realized, I wanted to do something really",
+  "text4Adjective": "magical",
+  "text5Entry": "Because, my dear friend,",
+  "text5Content": "You are truly special to me",
+  "smiley": "❤️",
+  "bigTextPart1": "L",
+  "bigTextPart2": "OVE",
+  "wishHeading": "Happy Birthday Arpitaa ji!",
+  "outroText": "Hope you loved this surprise, Arpitaa ji! Always a friend forever! 💖",
+  "replayText": "Replay Our Magic ✨",
+  "outroSmiley": "💖",
+  "music": "bgMusic.mp3",
+  "fonts": [
+    {
+      "name": "'Outfit', sans-serif",
+      "path": "https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap"
+    }
+  ]
+}

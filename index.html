@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="description" content="A magical birthday surprise crafted with love for Arpitaa ji ✨🎂">
+  <title>Happy Birthday Arpitaa ji! 💖✨</title>
+  <link rel="shortcut icon" type="image/png" href="favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Hide the avatars, crown, and dashed rings */
+    .start-avatar-wrap,
+    .lydia-dp,
+    .avatar-ring,
+    .avatar-ring-2,
+    .crown-badge {
+      display: none !important;
+    }
+    /* Add a beautiful beating heart animation to the empty dp-wrapper */
+    .dp-wrapper::before {
+      content: "❤️";
+      font-size: 6rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      height: 100%;
+      animation: heartbeat 1.2s infinite ease-in-out;
+      text-shadow: 0 0 20px rgba(255, 0, 127, 0.6);
+    }
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.15); }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Ambient Cosmic Background Orbs -->
+  <div class="ambient-glow orb-1"></div>
+  <div class="ambient-glow orb-2"></div>
+  <div class="ambient-glow orb-3"></div>
+  <div class="ambient-glow orb-4"></div>
+
+  <!-- Heart Rain Container -->
+  <div class="heart-rain" id="heartRain"></div>
+
+  <!-- Music Control Visualizer Pill -->
+  <div class="music-bar-container" id="musicPill">
+    <button id="musicToggle" class="play-pause-btn">▶</button>
+    <div class="music-info">
+      <span class="music-title">Birthday Melodies 🎵</span>
+      <span class="music-subtitle">Arpitaa ji Special</span>
+    </div>
+    <div class="equalizer">
+      <div class="eq-bar"></div>
+      <div class="eq-bar"></div>
+      <div class="eq-bar"></div>
+      <div class="eq-bar"></div>
+      <div class="eq-bar"></div>
+    </div>
+  </div>
+
+  <!-- Start Screen Glass Card -->
+  <div class="startSign" id="startSign">
+      <div class="glass-card">
+        <div class="start-icon-wrap">
+          <span class="start-icon">👑</span>
+          <span class="sparkle-badge">✨ Arpitaa ji Birthday Surprise ✨</span>
+        </div>
+        <h2 class="start-title shimmer-text">Happy Birthday Arpitaa ji!</h2>
+        <p class="start-sub">Put on your headphones & turn up the volume for a magical birthday surprise created specially
+          for my dear friend 🎧💖</p>
+
+      <!-- Friend Avatar on Start Card -->
+      <div class="start-avatar-wrap">
+        <img src="" alt="Arpitaa ji" class="start-avatar">
+        <div class="start-avatar-ring"></div>
+      </div>
+
+      <!-- Start Button -->
+      <button id="startButton" class="start-btn">
+        <span>🎂 Click to Begin Arpitaa ji's Surprise!</span>
+        <span class="btn-icon">✨</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="one">
+      <h1 class="one">
+        <span data-node-name="greeting" class="shimmer-text">Hey</span>
+        <span data-node-name="name" class="gradient-text">Arpitaa ji</span>
+      </h1>
+      <p class="two" data-node-name="greetingText">My dear friend &amp; absolute favorite person! 💖✨</p>
+    </div>
+    <div class="three">
+      <p data-node-name="text1" class="shimmer-text">It's your birthday, Arpitaa ji!!! 🥳💖</p>
+    </div>
+    <div class="four">
+      <div class="text-box glass-card-box">
+        <div class="chat-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="chat-title">A Message From My Heart 💌</span>
+        </div>
+        <p class="hbd-chatbox" data-node-name="textInChatBox">Happy Birthday to the most beautiful, sweet, and caring friend in the world, Arpitaa ji! Thank you for bringing so much love, warmth, and happiness into my life. You mean everything to me! 🎉💖✨</p>
+        <p class="fake-btn" data-node-name="sendButtonLabel">Send with Love 💌</p>
+      </div>
+    </div>
+    <div class="five">
+      <p class="idea-1" data-node-name="text2">I wanted to give you a special surprise, Arpitaa ji</p>
+      <p class="idea-2" data-node-name="text3">So I thought about it for a long time...</p>
+      <p class="idea-3">
+        <span data-node-name="text4">I realized, I wanted to do something really</span>
+        <strong data-node-name="text4Adjective" class="glow-pill">magical</strong>.
+      </p>
+      <p class="idea-4" data-node-name="text5Entry">Because, my dear friend,</p>
+      <p class="idea-5">
+        <span data-node-name="text5Content" class="shimmer-text">You are truly special to me</span>
+        <span class="smiley" data-node-name="smiley">❤️</span>
+      </p>
+      <p class="idea-6">
+        <span data-node-name="bigTextPart1" class="huge-char">L</span>
+        <span data-node-name="bigTextPart2" class="huge-char">OVE</span>
+      </p>
+    </div>
+    <div class="six">
+      <div class="dp-wrapper">
+        <div class="crown-badge">👑</div>
+        <img src="" alt="Arpitaa ji" class="lydia-dp" data-node-name="imagePath">
+        <div class="avatar-ring"></div>
+        <div class="avatar-ring-2"></div>
+        <span class="sister-badge badge-left">❤️ My Dear Friend</span>
+        <span class="sister-badge badge-right">✨ My Lifeline</span>
+        <span class="sister-badge badge-bottom">💖 Best Friend Forever</span>
+      </div>
+      <div class="wish">
+        <h3 class="wish-hbd shimmer-text" data-node-name="wishHeading">Happy Birthday Arpitaa ji!</h3>
+        <h5 data-node-name="wishText" class="wish-sub">May your life be full of endless laughter, pure joy, success, and all the happiness in the universe. So lucky to have a friend like you! 💖🎂</h5>
+      </div>
+    </div>
+    <div class="seven">
+      <div class="baloons">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+        <img src="ballon1.svg" alt="">
+        <img src="ballon2.svg" alt="">
+        <img src="ballon3.svg" alt="">
+      </div>
+    </div>
+    <!-- Interactive 3D Birthday Cake Stage -->
+    <div class="cake-stage" id="cakeStage">
+      <div class="cake-header">
+        <h2 class="cake-title shimmer-text">Make a Wish & Celebrate! 🎂✨</h2>
+        <p class="cake-subtitle" id="cakeInstruction">Click candles or tap "Blow Candles"! 🌬️</p>
+      </div>
+
+      <div class="cake-container" id="cakeContainer">
+        <!-- Golden Knife Element -->
+        <div class="cake-knife" id="cakeKnife">
+          <div class="knife-handle"></div>
+          <div class="knife-blade"></div>
+        </div>
+
+        <!-- Multi-Tier Cake -->
+        <div class="cake" id="cake">
+          <!-- Candles Layer -->
+          <div class="candles-wrapper" id="candlesWrapper">
+            <div class="candle candle-1" data-candle="1">
+              <div class="flame-glow"></div>
+              <div class="flame" id="flame1"></div>
+              <div class="wick"></div>
+              <div class="candle-stick"></div>
+            </div>
+            <div class="candle candle-2" data-candle="2">
+              <div class="flame-glow"></div>
+              <div class="flame" id="flame2"></div>
+              <div class="wick"></div>
+              <div class="candle-stick"></div>
+            </div>
+            <div class="candle candle-3" data-candle="3">
+              <div class="flame-glow"></div>
+              <div class="flame" id="flame3"></div>
+              <div class="wick"></div>
+              <div class="candle-stick"></div>
+            </div>
+            <div class="candle candle-4" data-candle="4">
+              <div class="flame-glow"></div>
+              <div class="flame" id="flame4"></div>
+              <div class="wick"></div>
+              <div class="candle-stick"></div>
+            </div>
+            <div class="candle candle-5" data-candle="5">
+              <div class="flame-glow"></div>
+              <div class="flame" id="flame5"></div>
+              <div class="wick"></div>
+              <div class="candle-stick"></div>
+            </div>
+          </div>
+
+          <!-- Top Cake Tier -->
+          <div class="cake-tier tier-top">
+            <div class="frosting-drips">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="cherries">
+              <span class="cherry">🍒</span>
+              <span class="cherry">🍒</span>
+              <span class="cherry">🍒</span>
+            </div>
+            <span class="tier-text">Happy Birthday</span>
+          </div>
+
+          <!-- Middle Cake Tier -->
+          <div class="cake-tier tier-middle">
+            <div class="frosting-drips">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="sprinkles">
+              <span class="dot-sprinkle s1"></span>
+              <span class="dot-sprinkle s2"></span>
+              <span class="dot-sprinkle s3"></span>
+              <span class="dot-sprinkle s4"></span>
+              <span class="dot-sprinkle s5"></span>
+            </div>
+            <span class="tier-text-sub">✨ ARPITAA JI ✨</span>
+          </div>
+
+          <!-- Bottom Cake Tier -->
+          <div class="cake-tier tier-bottom">
+            <div class="frosting-drips">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="sprinkles">
+              <span class="dot-sprinkle s1"></span>
+              <span class="dot-sprinkle s2"></span>
+              <span class="dot-sprinkle s3"></span>
+              <span class="dot-sprinkle s4"></span>
+              <span class="dot-sprinkle s5"></span>
+            </div>
+          </div>
+
+          <!-- Golden Base Plate -->
+          <div class="cake-plate"></div>
+        </div>
+
+        <!-- Served Slice Card -->
+        <div class="served-slice-card" id="servedSliceCard">
+          <div class="slice-plate">
+            <span class="slice-emoji">🍰</span>
+          </div>
+          <div class="slice-wish-text">
+            <h3>Special Cake Slice for Arpitaa ji! 💖</h3>
+            <p>Here's a piece of sweet birthday joy! May your year ahead be filled with love, laughter, success & endless magic! 🎉✨</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Control Buttons -->
+      <div class="cake-actions">
+        <button id="btnBlowCandles" class="cake-btn blow-btn">
+          <span>🌬️ Blow Out Candles</span>
+        </button>
+        <button id="btnCutCake" class="cake-btn cut-btn" disabled>
+          <span>🔪 Cut the Birthday Cake!</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="eight">
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="20" />
+      </svg>
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="20" />
+      </svg>
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="20" />
+      </svg>
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="20" />
+      </svg>
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="20" />
+      </svg>
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="20" />
+      </svg>
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="20" />
+      </svg>
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="20" />
+      </svg>
+      <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="20" r="20" />
+      </svg>
+    </div>
+    <div class="nine">
+      <p data-node-name="outroText" class="shimmer-text">Hope you loved this surprise, Arpitaa ji! Always a friend forever! 💖</p>
+
+      <!-- Interactive Cards Grid -->
+      <div class="interactive-cards-container">
+        <div class="wish-card" id="cardCake">
+          <span class="card-emoji">🎂</span>
+          <span class="card-text">Cut Birthday Cake!</span>
+        </div>
+        <div class="wish-card" id="card1">
+          <span class="card-emoji">🤗</span>
+          <span class="card-text">Tap for a Warm Hug!</span>
+        </div>
+        <div class="wish-card" id="card2">
+          <span class="card-emoji">🌟</span>
+          <span class="card-text">Tap for Endless Blessings</span>
+        </div>
+        <div class="wish-card" id="card3">
+          <span class="card-emoji">🎆</span>
+          <span class="card-text">Tap for Fireworks Blast!</span>
+        </div>
+      </div>
+
+      <p id="replay" data-node-name="replayText" class="glow-pill-replay">Replay Our Magic ✨</p>
+      <p class="last-smile" data-node-name="outroSmiley">💖</p>
+    </div>
+    <canvas id="fireworksCanvas"></canvas>
+    <!-- WebGL Canvas for 3D Cake -->
+    <canvas id="webglCanvas" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 10;"></canvas>
+  </div>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confettiCanvas" style="pointer-events: none; z-index: 100; position: fixed; top: 0; left: 0;"></canvas>
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/EasePack.min.js"></script>
+<script type="application/javascript" src="magic.js"></script>
+<script type="application/javascript" src="firework.js"></script>
+<script type="application/javascript" src="main.js"></script>
+
+</html>
